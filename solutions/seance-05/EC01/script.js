@@ -27,9 +27,27 @@ for (const recipe of recipes) {
   const card = document.createElement("div");
   card.classList.add("recipe-card");
 
+  if(recipe.duration <= 20){
+    card.classList.add("quick");
+  }
   const heading = document.createElement("h2");
   heading.textContent = recipe.title;
 
   card.appendChild(heading);
   recipesContainer.appendChild(card);
+
+  const duration = document.createElement("p");
+  duration.textContent = `Durée : ${recipe.duration} min`;
+  card.appendChild(duration);
+
+  const button = document.createElement("button");
+  button.textContent = "Voir";
+  button.dataset.id = recipe.id;
+
+  card.appendChild(button);
+
 }
+
+const count = document.querySelector("#count");
+count.textContent = `${recipes.length} recettes`;
+
