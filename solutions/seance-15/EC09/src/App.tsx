@@ -5,7 +5,7 @@ import MoviesPage from "./pages/MoviesPage";
 import MyListPage from "./pages/MyListPage";
 import NotFoundPage from "./pages/NotFoundPage";
 import { useState } from "react";
-import { movies } from "./data/movies";
+
 
 const App = () => {
   const [myList, setMyList] = useState<number[]>([]);
@@ -22,7 +22,7 @@ const App = () => {
     <BrowserRouter>
       <Routes>
         <Route element={<Layout />}>
-          <Route path="/" element={<HomePage />} />
+          <Route path="/" element={<HomePage myList = {myList} />} />
           <Route
             path="/movies"
             element={

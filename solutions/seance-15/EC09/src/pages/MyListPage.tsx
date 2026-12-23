@@ -10,13 +10,17 @@ const MyListPage = (props: MylistPageProps) => {
   return (
     <>
       <h1>Ma liste</h1>
-      <ul>
-        {mesFilms.map((movie) => (
-          <li key={movie.id}>
-            {movie.title} - {movie.year}
-          </li>
-        ))}
-      </ul>
+      {props.myList.length === 0 ? (
+        <p>Ta liste est vide</p>
+      ) : (
+        <ul>
+          {mesFilms.map((movie) => (
+            <li key={movie.id}>
+              {movie.title} - {movie.year}
+            </li>
+          ))}
+        </ul>
+      )}
     </>
   );
 };
