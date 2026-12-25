@@ -1,6 +1,8 @@
 import { useState } from "react";
 import Clock from "./components/Clock";
 import Stopwatch from "./components/Stopwatch";
+import CartMessage from "./components/CartMessage";
+import Countdown from "./components/Countdown";
 
 function App() {
   const [showClock, setShowclock] = useState(true);
@@ -11,11 +13,12 @@ function App() {
         <button onClick={() => setShowclock(!showClock)}>
           Afficher / Masquer
         </button>
-        <p>{String(showClock)}</p>
         {showClock ? <Clock/> : null }
       </div>
 
       <Stopwatch/>
+      <CartMessage/>
+      <Countdown/>
     </>
   );
 }

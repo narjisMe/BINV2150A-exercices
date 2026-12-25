@@ -34,7 +34,6 @@ const Stopwatch =()=>{
 
     return (
         <>
-        <p>{tenths}</p>
         <button onClick={() => setRunning(true)}>Demarrer</button>
         <button onClick={() => setRunning(false)}>Pause</button>
         <button onClick={handleReset}>Remettre a 0</button>
