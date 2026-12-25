@@ -15,7 +15,7 @@ const Countdown =()=> {
         if(running === true && remaining === 0){
             document.title = "Terminé !";
         }
-    })
+    }, [remaining, running]);
 
     useEffect(()=>{
         if(!running || remaining === 0) return;
