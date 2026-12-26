@@ -20,10 +20,9 @@ export const useBestScore = ()=> {
         localStorage.setItem("bestScore", JSON.stringify(bestScore));
     }, [bestScore]);
 
-    const stored = localStorage.getItem("bestScore");
 
     const saveScore = (newScore: number) => {
-       if(newScore > JSON.parse(stored)){
+       if(newScore > bestScore){
         setBestscore(newScore);
        }
 
