@@ -1,0 +1,1 @@
+export const slots = ["8h-10h", "10h-12h", "13h-15h", "15h-17h"];
