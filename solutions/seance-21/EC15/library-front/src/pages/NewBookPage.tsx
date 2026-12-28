@@ -12,7 +12,7 @@ const NewBookPage = ( )=> {
     const navigate = useNavigate();
 
     const handleAdd = () => {
-        createBook({title, author, year: Number(year), available: true})
+        createBook({title, author, year: Number(year), available: available})
         .then((book)=> navigate(`/books/${book.id}`))
         .catch(()=> setError("Impossible d'ajouter le livre"))
     }
