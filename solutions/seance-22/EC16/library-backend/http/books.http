@@ -1,0 +1,14 @@
+@server = http://localhost:3000
+
+### Tous les livres -> 200
+GET {{server}}/books
+
+### Créer un livre -> 201
+POST {{server}}/books
+Content-Type: application/json
+
+{
+  "title": "Persepolis",
+  "author": "Marjane Satrapi",
+  "year": 2000
+}
