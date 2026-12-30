@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "title": "Dune",
+    "author": "Frank Herbert",
+    "year": 1965,
+    "available": true
+  },
+  {
+    "id": 2,
+    "title": "1984",
+    "author": "George Orwell",
+    "year": 1949,
+    "available": false
+  },
+  {
+    "id": 4,
+    "title": "L'Étranger",
+    "author": "Albert Camus",
+    "year": 1942,
+    "available": true
+  },
+  {
+    "id": 5,
+    "title": "Fondation",
+    "author": "Isaac Asimov",
+    "year": 1951,
+    "available": false
+  },
+  {
+    "id": 6,
+    "title": "Le Seigneur des anneaux",
+    "author": "J. R. R. Tolkien",
+    "year": 1954,
+    "available": true
+  },
+  {
+    "id": 7,
+    "title": "Les Misérables",
+    "author": "Victor Hugo",
+    "year": 1862,
+    "available": false
+  },
+  {
+    "id": 8,
+    "title": "Harry Potter à l'école des sorciers",
+    "author": "J. K. Rowling",
+    "year": 1997,
+    "available": true
+  },
+  {
+    "id": 9,
+    "title": "Persepolis",
+    "author": "Marjane Satrapi",
+    "year": 2000,
+    "available": true
+  }
+]
