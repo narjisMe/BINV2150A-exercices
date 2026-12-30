@@ -35,6 +35,16 @@ const RegisterPage = (props: RegisterPageProps) => {
         ></input>
       </label>
 
+      <label>
+        Prénom
+        <input value={firstName} onChange={(e) => setFirstname(e.target.value)}></input>
+      </label>
+
+      <label>
+        Nom
+        <input value={lastName} onChange={(e) => setLastname(e.target.value)}></input>
+      </label>
+
       <button onClick={() => handleRegister()}>S'Inscrire</button>
       <p>{error}</p>
     </>
